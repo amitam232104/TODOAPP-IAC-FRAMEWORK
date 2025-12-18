@@ -22,10 +22,10 @@ variable "networks" {
   }))
 }
 
-# variable "vms" {
+variable "vms" {
 
-# }
-# variable "public_ips" {}
+}
+variable "public_ips" {}
 
-# variable "dbs" {}
-# variable "aks_clusters" {}
+variable "dbs" {}
+variable "aks_clusters" {}
